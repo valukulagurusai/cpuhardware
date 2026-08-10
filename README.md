@@ -114,7 +114,7 @@ VITE_RAZORPAY_KEY_ID=rzp_test_xxx
 cd backend
 npx prisma db push        # Push schema to Neon
 npx prisma generate       # Generate Prisma client
-node src/seed.js          # Seed 16 hardware products
+node src/seed.js          # Seed 16  products
 ```
 
 ---

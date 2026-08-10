@@ -226,5 +226,5 @@ Open http://localhost:5173
 
 MIT — Built for educational and production use.
 =======
-# HardwareProducts
+# CPUHardware
 >>>>>>> 76a4b63f435942e9542117e1cc57f13d4465aefc
